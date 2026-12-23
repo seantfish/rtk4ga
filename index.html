@@ -21,9 +21,20 @@
       },
     };
   </script>
+  <style>
+    html { overflow-y: scroll; }
+  </style>
 </head>
 
 <body class="bg-[#e8eadf] text-[#1f2923] antialiased">
+  <nav class="border-b border-[#d0d5c3] bg-[#dde1d1]">
+    <div class="mx-auto flex max-w-2xl items-center gap-6 px-6 py-3.5 text-sm">
+      <a href="index.html" class="font-semibold text-[#162019] underline underline-offset-4">Overview</a>
+      <a href="map.html" class="font-medium text-[#556358] hover:text-[#162019] transition">Simulated Map</a>
+      <a href="research.html" class="font-medium text-[#556358] hover:text-[#162019] transition">Research</a>
+    </div>
+  </nav>
+
   <!-- Full-Width Hero Banner -->
   <header class="relative flex h-64 w-full flex-col justify-between border-b border-[#d0d5c3] bg-[#dde1d1] sm:h-80">
     <div class="flex flex-1 items-center justify-center pt-6">
@@ -68,7 +79,7 @@
       </p>
     </section>
 
-    <section class="pt-8">
+    <section class="border-b border-[#d0d5c3] py-8">
       <h2 class="text-xl font-semibold leading-snug text-[#162019]">
         Consider the possibility of decentralized RTK infrastructure.
       </h2>
@@ -81,7 +92,22 @@
       <div class="mt-8">
         <a href="map.html"
           class="inline-block rounded-lg bg-[#2f5233] px-5 py-2.5 text-sm font-semibold text-[#f5f6f0] hover:bg-[#244028] transition">
-          Open Coverage Map
+          Open Simulated Map
+        </a>
+      </div>
+    </section>
+
+    <section class="pt-8">
+      <h2 class="text-xl font-semibold leading-snug text-[#162019]">
+        Research
+      </h2>
+      <p class="mt-3 text-base leading-relaxed text-[#3a473d]">
+        Ongoing research on the current state of RTK/PPK in Georgia and directions for implementation..
+      </p>
+      <div class="mt-6">
+        <a href="research.html"
+          class="inline-block rounded-lg border border-[#2f5233] px-5 py-2.5 text-sm font-semibold text-[#2f5233] hover:bg-[#dde1d1] transition">
+          View Research
         </a>
       </div>
     </section>
